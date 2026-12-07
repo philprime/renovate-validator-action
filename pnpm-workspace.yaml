@@ -3,3 +3,6 @@ allowBuilds:
   dtrace-provider: false
   protobufjs: false
   re2: true
+minimumReleaseAgeExclude:
+  - "@renovatebot/base-image@14.8.2"
+  - renovate@45.18.0
